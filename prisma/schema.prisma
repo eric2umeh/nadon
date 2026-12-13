@@ -1,0 +1,191 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  role         String   @default("STAFF") // ADMIN | STAFF
+  active       Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  chatReplies  ChatMessage[]
+}
+
+model Setting {
+  id             String @id @default("main")
+  companyName    String @default("Nadon")
+  officePhone    String @default("+234 803 000 0000")
+  officeWhatsapp String @default("2348030000000")
+  officeEmail    String @default("office@nadonimportation.com")
+  alertEmail     String @default("office@nadonimportation.com")
+  officeAddress  String @default("Alaba International Market, Lagos, Nigeria")
+  hours          String @default("Monday – Saturday, 9:00am – 6:00pm")
+  aboutEn        String @default("")
+  aboutFr        String @default("")
+}
+
+model Category {
+  id        String    @id @default(cuid())
+  slug      String    @unique
+  nameEn    String
+  nameFr    String
+  sortOrder Int       @default(0)
+  products  Product[]
+}
+
+model Product {
+  id             String          @id @default(cuid())
+  slug           String          @unique
+  nameEn         String
+  nameFr         String
+  summaryEn      String          @default("")
+  summaryFr      String          @default("")
+  descriptionEn  String          @default("")
+  descriptionFr  String          @default("")
+  categoryId     String
+  category       Category        @relation(fields: [categoryId], references: [id])
+  imageUrl       String          @default("")
+  gallery        String          @default("[]")
+  videoUrl       String          @default("")
+  lotPrice       Int             @default(0)
+  currency       String          @default("NGN")
+  typicalQty     Int             @default(1)
+  unitEn         String          @default("pcs")
+  unitFr         String          @default("pcs")
+  featured       Boolean         @default(false)
+  regularBuyers  Boolean         @default(false)
+  active         Boolean         @default(true)
+  sortOrder      Int             @default(0)
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+  containerItems ContainerItem[]
+  enquiryItems   EnquiryItem[]
+  stock          StockItem?
+}
+
+model Container {
+  id          String          @id @default(cuid())
+  code        String          @unique
+  titleEn     String
+  titleFr     String
+  status      String          @default("PLANNING")
+  origin      String          @default("Japan")
+  destination String          @default("Lagos, Nigeria")
+  loadDate    DateTime?
+  shipDate    DateTime?
+  arrivalDate DateTime?
+  notesEn     String          @default("")
+  notesFr     String          @default("")
+  coverImage  String          @default("")
+  published   Boolean         @default(true)
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+  items       ContainerItem[]
+}
+
+model ContainerItem {
+  id          String    @id @default(cuid())
+  containerId String
+  container   Container @relation(fields: [containerId], references: [id], onDelete: Cascade)
+  productId   String
+  product     Product   @relation(fields: [productId], references: [id])
+  quantity    Int
+  lotPrice    Int
+  reservedQty Int       @default(0)
+
+  @@unique([containerId, productId])
+}
+
+model StockItem {
+  id        String   @id @default(cuid())
+  productId String   @unique
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  quantity  Int      @default(0)
+  location  String   @default("Warehouse, Alaba")
+  notes     String   @default("")
+  updatedAt DateTime @updatedAt
+}
+
+model Enquiry {
+  id            String        @id @default(cuid())
+  trackingCode  String        @unique
+  buyerName     String
+  phone         String
+  email         String        @default("")
+  country       String
+  city          String        @default("")
+  pickup        String        @default("ALABA") // ALABA | COTONOU | OTHER
+  language      String        @default("en")
+  message       String        @default("")
+  status        String        @default("NEW")
+  depositAmount Int           @default(0)
+  totalAmount   Int           @default(0)
+  paidAmount    Int           @default(0)
+  staffNote     String        @default("")
+  lastCallAt    DateTime?
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+  items         EnquiryItem[]
+}
+
+model EnquiryItem {
+  id        String  @id @default(cuid())
+  enquiryId String
+  enquiry   Enquiry @relation(fields: [enquiryId], references: [id], onDelete: Cascade)
+  productId String
+  product   Product @relation(fields: [productId], references: [id])
+  quantity  Int
+}
+
+model Media {
+  id        String   @id @default(cuid())
+  kind      String   @default("IMAGE") // IMAGE | VIDEO
+  url       String
+  captionEn String   @default("")
+  captionFr String   @default("")
+  page      String   @default("HOME")
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+}
+
+model ChatConversation {
+  id          String        @id @default(cuid())
+  visitorName String
+  phone       String        @default("")
+  email       String        @default("")
+  locale      String        @default("en")
+  status      String        @default("OPEN")
+  lastAt      DateTime      @default(now())
+  createdAt   DateTime      @default(now())
+  messages    ChatMessage[]
+}
+
+model ChatMessage {
+  id             String           @id @default(cuid())
+  conversationId String
+  conversation   ChatConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  sender         String // VISITOR | STAFF
+  staffId        String?
+  staff          User?            @relation(fields: [staffId], references: [id])
+  body           String
+  language       String           @default("en")
+  createdAt      DateTime         @default(now())
+}
+
+model ProductWish {
+  id        String   @id @default(cuid())
+  name      String
+  phone     String
+  country   String   @default("")
+  product   String
+  notes     String   @default("")
+  createdAt DateTime @default(now())
+}

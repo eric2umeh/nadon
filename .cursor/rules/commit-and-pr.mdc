@@ -1,0 +1,34 @@
+---
+description: Always show per-file commit messages and a GitHub PR summary after file changes
+alwaysApply: true
+---
+
+# Commits and PRs after every file change
+
+When you change files, always do both of the following in the user-facing reply. Do not skip this, even for small edits.
+
+## 1. Per-file commit messages
+
+List **every file you created, edited, or deleted**, each with its own commit message (1–2 sentences, why not what).
+
+```
+**Commit messages by file**
+- `path/to/file.ts` — <commit message>
+- `path/to/other.tsx` — <commit message>
+```
+
+If you also create a git commit, use those messages (one commit is fine; still list a message per file in chat).
+
+## 2. GitHub PR summary
+
+Always include a GitHub-style PR summary for the change, even if you have not opened the PR yet:
+
+```
+## Summary
+- …
+
+## Test plan
+- [ ] …
+```
+
+If the user asked to open a PR, create it with `gh pr create` using that summary and return the PR URL.
