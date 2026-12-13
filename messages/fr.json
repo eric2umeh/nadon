@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "title": "Nadon | Marchandises d’occasion du Japon à Lagos",
+    "description": "Vélos, machines à tricoter, machines à coudre, bus Hiace et plus, en gros, du Japon. Marché Alaba, Lagos. Appelez le bureau avant de payer."
+  },
+  "brand": "Nadon",
+  "nav": {
+    "home": "Accueil",
+    "goods": "Marchandises",
+    "containers": "Conteneurs",
+    "how": "Comment acheter",
+    "track": "Suivre la commande",
+    "contact": "Contact",
+    "request": "Demander des marchandises",
+    "wish": "Demander un produit"
+  },
+  "topbar": {
+    "from": "Japon → Lagos",
+    "call": "Appeler le bureau",
+    "hours": "Lun–Sam"
+  },
+  "hero": {
+    "kicker": "Marchandises d’occasion du Japon. Vendues en gros.",
+    "title": "La plateforme B2B de gros pour le commerce Japon–Lagos.",
+    "text": "Nous amenons 10 à 20 conteneurs tous les 3 à 4 mois. Vous réservez le lot, vous appelez le bureau, puis vous versez un acompte pour les articles demandés. Pas de paiement en ligne.",
+    "ctaCall": "Appeler le bureau",
+    "ctaRequest": "Demander ce lot",
+    "ctaGoods": "Voir les marchandises",
+    "next": "Produit suivant"
+  },
+  "shop": {
+    "welcome": "Bienvenue chez Nadon",
+    "search": "Rechercher vélos, machines, bus...",
+    "track": "Suivi",
+    "request": "Demande",
+    "categories": "Acheter par catégorie",
+    "viewAll": "Tout voir",
+    "deals": "Meilleurs lots pour vous",
+    "regular": "Les acheteurs réguliers prennent ceci",
+    "coming": "Dans les prochains conteneurs",
+    "newsletter": "Rejoindre la liste des acheteurs",
+    "newsletterText": "Recevez un message quand un conteneur se charge au Japon. Puis appelez le bureau.",
+    "statProducts": "types de marchandises",
+    "statTrips": "mois par voyage",
+    "statBoxes": "conteneurs",
+    "statCountries": "pays nous achètent"
+  },
+  "callFirst": {
+    "title": "Veuillez appeler le bureau avant d’envoyer de l’argent.",
+    "text": "Nous confirmons vos articles et l’acompte au téléphone. Ne payez pas avant d’avoir parlé au bureau."
+  },
+  "stats": {
+    "bikes": "Vélos Mama Chari et pliants",
+    "trips": "Un voyage tous les 3–4 mois",
+    "boxes": "Environ 10–20 conteneurs",
+    "market": "Marché international d’Alaba"
+  },
+  "featured": {
+    "title": "Ce que nous amenons le plus",
+    "text": "Ce sont les marchandises que les acheteurs réguliers prennent. Le prix est pour toute la quantité, pas pour une pièce.",
+    "all": "Voir toutes les marchandises",
+    "lot": "Prix du lot",
+    "qty": "Quantité habituelle",
+    "regular": "Les acheteurs réguliers prennent ceci"
+  },
+  "how": {
+    "title": "Comment acheter",
+    "text": "Étapes simples. Vous parlez au bureau avant tout paiement.",
+    "s1t": "Voir les marchandises",
+    "s1d": "Regardez ce qui arrive dans le prochain conteneur, ou ce qui est déjà à Lagos.",
+    "s2t": "Envoyer une demande",
+    "s2d": "Choisissez les articles et la quantité. Vous recevez un code de suivi.",
+    "s3t": "Appeler le bureau",
+    "s3d": "Nous confirmons les marchandises et l’acompte pour ces articles seulement.",
+    "s4t": "Payer, puis récupérer",
+    "s4d": "Payez l’acompte ou le total convenu. Suivez jusqu’à ce que les marchandises soient prêtes."
+  },
+  "containers": {
+    "title": "Conteneurs en route",
+    "text": "Voyez le contenu, la date de départ du Japon et la date d’arrivée.",
+    "empty": "Aucun conteneur publié pour le moment.",
+    "view": "Voir ce conteneur",
+    "items": "articles",
+    "from": "De",
+    "to": "Vers",
+    "eta": "Arrivée prévue",
+    "booked": "déjà réservé",
+    "lot": "Prix du lot",
+    "qty": "Quantité",
+    "request": "Demander ce lot",
+    "list": "Marchandises dans ce conteneur",
+    "note": "Toutes les marchandises sont vendues en lot de gros. Vous achetez la quantité, pas une pièce au prix du détail."
+  },
+  "status": {
+    "PLANNING": "Préparation au Japon",
+    "LOADING_JAPAN": "Chargement du conteneur",
+    "AT_SEA": "Sur le navire",
+    "ARRIVED": "Arrivé au Nigeria",
+    "UNLOADING": "Déchargement",
+    "IN_WAREHOUSE": "À l’entrepôt",
+    "CLOSED": "Terminé"
+  },
+  "gallery": {
+    "title": "Chargement et déchargement",
+    "text": "Comment le conteneur est chargé au Japon et ouvert à l’arrivée."
+  },
+  "region": {
+    "title": "Acheteurs de Cotonou et d’autres pays",
+    "text": "Vous pouvez demander les marchandises vous-même. Appelez le bureau. Vous pouvez récupérer à Alaba ou demander de l’aide pour le transport."
+  },
+  "goods": {
+    "title": "Toutes les marchandises",
+    "text": "Produits d’occasion du Japon. Vendus en lots de gros.",
+    "search": "Rechercher",
+    "all": "Tout",
+    "coming": "Dans un conteneur à venir",
+    "request": "Demander ceci",
+    "empty": "Aucune marchandise ne correspond."
+  },
+  "product": {
+    "wholesale": "Lot de gros",
+    "call": "Appeler pour réserver",
+    "request": "Demander ce produit",
+    "inContainers": "Dans ces conteneurs",
+    "none": "Pas encore dans un conteneur publié. Vous pouvez quand même envoyer une demande.",
+    "note": "Vous achetez le lot complet ou la quantité convenue au téléphone. Le prix est le prix de gros pour cette quantité."
+  },
+  "request": {
+    "title": "Demander des marchandises",
+    "text": "Dites-nous ce que vous voulez. Puis appelez le bureau avec votre code. N’envoyez pas d’argent pour l’instant.",
+    "name": "Votre nom",
+    "phone": "Téléphone (WhatsApp de préférence)",
+    "email": "Email (optionnel)",
+    "country": "Pays",
+    "city": "Ville",
+    "pickup": "Comment vous prendrez les marchandises",
+    "alaba": "Récupération à Alaba, Lagos",
+    "cotonou": "Je viens de Cotonou / de la frontière",
+    "other": "Autre — on en parlera au téléphone",
+    "message": "Message",
+    "items": "Articles demandés",
+    "qty": "Quantité",
+    "submit": "Envoyer la demande",
+    "sending": "Envoi…",
+    "doneTitle": "Demande reçue",
+    "doneText": "Appelez le bureau maintenant. Donnez ce code de suivi. Ils vous diront l’acompte pour les articles demandés.",
+    "code": "Votre code de suivi",
+    "another": "Nouvelle demande",
+    "error": "Remplissez le nom, le téléphone, le pays et au moins un article."
+  },
+  "track": {
+    "title": "Suivre votre commande",
+    "text": "Entrez le code donné après votre demande.",
+    "placeholder": "ex. ND-8F3K2A",
+    "button": "Vérifier",
+    "notFound": "Code introuvable. Vérifiez-le, ou appelez le bureau.",
+    "items": "Vos articles",
+    "deposit": "Acompte pour vos articles",
+    "total": "Total convenu",
+    "paid": "Montant payé",
+    "balance": "Reste à payer",
+    "call": "Appeler le bureau pour cette commande"
+  },
+  "enquiryStatus": {
+    "NEW": "Demande reçue — veuillez appeler le bureau",
+    "CALLED": "Le bureau vous a parlé",
+    "DEPOSIT_SET": "Acompte convenu pour vos articles",
+    "DEPOSIT_PAID": "Acompte reçu",
+    "BALANCE_PAID": "Tout est payé",
+    "READY": "Marchandises prêtes",
+    "COLLECTED": "Récupéré",
+    "CANCELLED": "Annulé"
+  },
+  "wish": {
+    "title": "Demandez-nous d’amener un produit",
+    "text": "Si vous voulez quelque chose qui n’est pas sur la liste, dites-le. Nous l’utilisons pour remplir les prochains conteneurs.",
+    "product": "Que voulez-vous ?",
+    "submit": "Envoyer",
+    "thanks": "Merci. Nous regarderons cela pour le prochain voyage."
+  },
+  "contact": {
+    "title": "Appeler ou visiter le bureau",
+    "text": "Parlez-nous avant de payer. Le numéro du bureau est la première étape de chaque commande.",
+    "phone": "Téléphone du bureau",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "address": "Adresse",
+    "hours": "Horaires"
+  },
+  "about": {
+    "title": "À propos"
+  },
+  "chat": {
+    "open": "Discuter avec le bureau",
+    "title": "Chat du bureau",
+    "intro": "Envoyez un message. Nous répondrons ici. Pour l’argent et la réservation, appelez.",
+    "name": "Votre nom",
+    "phone": "Téléphone",
+    "start": "Commencer",
+    "placeholder": "Votre message",
+    "send": "Envoyer",
+    "translate": "Traduire",
+    "showOriginal": "Voir l’original",
+    "offline": "Si la réponse est lente, appelez le bureau."
+  },
+  "footer": {
+    "line": "Marchandises d’occasion du Japon. Lots de gros depuis Alaba, Lagos.",
+    "rights": "Nadon"
+  }
+}

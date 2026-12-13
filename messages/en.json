@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "title": "Nadon | Used goods from Japan to Lagos",
+    "description": "Wholesale used bicycles, knitting machines, sewing machines, Hiace buses and more from Japan. Alaba International Market, Lagos. Call the office before you pay."
+  },
+  "brand": "Nadon",
+  "nav": {
+    "home": "Home",
+    "goods": "Goods",
+    "containers": "Containers",
+    "how": "How to buy",
+    "track": "Track order",
+    "contact": "Contact",
+    "request": "Request goods",
+    "wish": "Ask for a product"
+  },
+  "topbar": {
+    "from": "Japan → Lagos",
+    "call": "Call the office",
+    "hours": "Mon–Sat"
+  },
+  "hero": {
+    "kicker": "Used goods from Japan. Sold in bulk.",
+    "title": "The leading B2B wholesale platform for Japan-to-Lagos trade.",
+    "text": "We bring 10 to 20 containers every 3 to 4 months. You book the lot, call the office, then pay a deposit for the items you want. No payment online.",
+    "ctaCall": "Call the office",
+    "ctaRequest": "Request this lot",
+    "ctaGoods": "See goods",
+    "next": "Next product"
+  },
+  "shop": {
+    "welcome": "Welcome to Nadon",
+    "search": "Search bicycles, machines, buses and more...",
+    "track": "Track",
+    "request": "Request",
+    "categories": "Shop from top categories",
+    "viewAll": "View all",
+    "deals": "Best lots for you",
+    "regular": "Regular buyers take these",
+    "coming": "Coming in the next containers",
+    "newsletter": "Join our buyer list",
+    "newsletterText": "Get a message when a new container is loading in Japan. Then call the office to book.",
+    "statProducts": "goods types",
+    "statTrips": "months per trip",
+    "statBoxes": "containers",
+    "statCountries": "countries buy from us"
+  },
+  "callFirst": {
+    "title": "Please call the office before you send any money.",
+    "text": "We confirm your items and the deposit on the phone. Do not pay until you have spoken with the office."
+  },
+  "stats": {
+    "bikes": "Mama Chari & folding bikes",
+    "trips": "A trip every 3–4 months",
+    "boxes": "About 10–20 containers",
+    "market": "Alaba International Market"
+  },
+  "featured": {
+    "title": "What we bring most",
+    "text": "These are the goods regular buyers take. Price is for the whole quantity, not one piece.",
+    "all": "See all goods",
+    "lot": "Price for the lot",
+    "qty": "Usual quantity",
+    "regular": "Regular buyers take this"
+  },
+  "how": {
+    "title": "How to buy",
+    "text": "Simple steps. You talk to the office before any money is sent.",
+    "s1t": "See the goods",
+    "s1d": "Look at what is coming in the next container, or what is already in Lagos.",
+    "s2t": "Send a request",
+    "s2d": "Choose the items and quantity you want. You get a tracking code.",
+    "s3t": "Call the office",
+    "s3d": "We confirm the goods and the deposit for those items only.",
+    "s4t": "Pay, then collect",
+    "s4d": "Pay the deposit or full amount the office agrees. Track until the goods are ready."
+  },
+  "containers": {
+    "title": "Containers on the way",
+    "text": "See what is inside, when it left Japan, and when it should arrive.",
+    "empty": "No published containers yet.",
+    "view": "See this container",
+    "items": "items",
+    "from": "From",
+    "to": "To",
+    "eta": "Expected arrival",
+    "booked": "already booked",
+    "lot": "Lot price",
+    "qty": "Quantity",
+    "request": "Request this lot",
+    "list": "Goods in this container",
+    "note": "All goods are sold as a wholesale lot. You buy the quantity, not one piece at a shop price."
+  },
+  "status": {
+    "PLANNING": "Getting ready in Japan",
+    "LOADING_JAPAN": "Loading the container",
+    "AT_SEA": "On the ship",
+    "ARRIVED": "Arrived in Nigeria",
+    "UNLOADING": "Offloading",
+    "IN_WAREHOUSE": "In the warehouse",
+    "CLOSED": "Finished"
+  },
+  "gallery": {
+    "title": "Loading and offloading",
+    "text": "How the container is packed in Japan and opened when it reaches us."
+  },
+  "region": {
+    "title": "Buyers from Cotonou and other countries",
+    "text": "You can request goods yourself. Call the office. You can collect in Alaba or ask us to help you move the goods."
+  },
+  "goods": {
+    "title": "All goods",
+    "text": "Used products from Japan. Sold in wholesale lots.",
+    "search": "Search goods",
+    "all": "All",
+    "coming": "In a coming container",
+    "request": "Request this",
+    "empty": "No goods match that search."
+  },
+  "product": {
+    "wholesale": "Wholesale lot",
+    "call": "Call to book",
+    "request": "Request this product",
+    "inContainers": "Coming in these containers",
+    "none": "Not on a published container yet. You can still send a request.",
+    "note": "You buy the full lot or the quantity we agree on the phone. Price is wholesale for that quantity."
+  },
+  "request": {
+    "title": "Request goods",
+    "text": "Tell us what you want. Then call the office with your tracking code. Do not send money yet.",
+    "name": "Your name",
+    "phone": "Phone (WhatsApp number is best)",
+    "email": "Email (optional)",
+    "country": "Country",
+    "city": "City",
+    "pickup": "How you will take the goods",
+    "alaba": "Collect at Alaba, Lagos",
+    "cotonou": "I am coming from Cotonou / the border",
+    "other": "Other — I will discuss on the phone",
+    "message": "Message",
+    "items": "Items you want",
+    "qty": "Quantity",
+    "submit": "Send request",
+    "sending": "Sending…",
+    "doneTitle": "Request received",
+    "doneText": "Please call the office now. Give them this tracking code. They will tell you the deposit for the items you asked for.",
+    "code": "Your tracking code",
+    "another": "Send another request",
+    "error": "Please fill your name, phone, country and at least one item."
+  },
+  "track": {
+    "title": "Track your order",
+    "text": "Enter the code we gave you after your request.",
+    "placeholder": "e.g. ND-8F3K2A",
+    "button": "Check",
+    "notFound": "We could not find that code. Check it and try again, or call the office.",
+    "items": "Your items",
+    "deposit": "Deposit for your items",
+    "total": "Agreed total",
+    "paid": "Amount paid",
+    "balance": "Balance left",
+    "call": "Call the office about this order"
+  },
+  "enquiryStatus": {
+    "NEW": "Request received — please call the office",
+    "CALLED": "Office has spoken with you",
+    "DEPOSIT_SET": "Deposit agreed for your items",
+    "DEPOSIT_PAID": "Deposit received",
+    "BALANCE_PAID": "Fully paid",
+    "READY": "Goods are ready",
+    "COLLECTED": "Collected",
+    "CANCELLED": "Cancelled"
+  },
+  "wish": {
+    "title": "Ask us to bring a product",
+    "text": "If you want something that is not on the list, tell us. We use this when we fill the next containers.",
+    "product": "What do you want?",
+    "submit": "Send",
+    "thanks": "Thank you. We will look at this for the next trip."
+  },
+  "contact": {
+    "title": "Call or visit the office",
+    "text": "Talk to us before you pay. The office line is the first step for every order.",
+    "phone": "Office phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Hours"
+  },
+  "about": {
+    "title": "About the business"
+  },
+  "chat": {
+    "open": "Chat with the office",
+    "title": "Office chat",
+    "intro": "Send a message. We will reply here. For money and booking, please call.",
+    "name": "Your name",
+    "phone": "Phone",
+    "start": "Start chat",
+    "placeholder": "Type a message",
+    "send": "Send",
+    "translate": "Translate",
+    "showOriginal": "Show original",
+    "offline": "If we are slow to reply, call the office."
+  },
+  "footer": {
+    "line": "Used goods from Japan. Wholesale lots from Alaba, Lagos.",
+    "rights": "Nadon"
+  }
+}
