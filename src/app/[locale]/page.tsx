@@ -5,10 +5,13 @@ import {
   Bus,
   ChevronRight,
   Gamepad2,
+  House,
+  Laptop,
+  Music,
   Phone,
   Scissors,
   Ship,
-  Store,
+  Zap,
 } from "lucide-react";
 import { CallOffice } from "@/components/CallOffice";
 import { MediaEmbed } from "@/components/MediaEmbed";
@@ -22,10 +25,13 @@ export const dynamic = "force-dynamic";
 
 const catStyle: Record<string, { bg: string; Icon: typeof Bike }> = {
   bicycles: { bg: "bg-blue-50", Icon: Bike },
-  machines: { bg: "bg-violet-50", Icon: Scissors },
   vehicles: { bg: "bg-amber-50", Icon: Bus },
   games: { bg: "bg-emerald-50", Icon: Gamepad2 },
-  other: { bg: "bg-rose-50", Icon: Store },
+  music: { bg: "bg-violet-50", Icon: Music },
+  computers: { bg: "bg-sky-50", Icon: Laptop },
+  machines: { bg: "bg-orange-50", Icon: Scissors },
+  power: { bg: "bg-yellow-50", Icon: Zap },
+  home: { bg: "bg-rose-50", Icon: House },
 };
 
 export default async function HomePage({
@@ -39,7 +45,10 @@ export default async function HomePage({
 
   const [products, categories, containers, media, productCount] = await Promise.all([
     prisma.product.findMany({ where: { active: true }, orderBy: { sortOrder: "asc" } }),
-    prisma.category.findMany({ orderBy: { sortOrder: "asc" } }),
+    prisma.category.findMany({
+      where: { products: { some: { active: true } } },
+      orderBy: { sortOrder: "asc" },
+    }),
     prisma.container.findMany({
       where: { published: true, status: { not: "CLOSED" } },
       include: { items: true },
@@ -98,7 +107,7 @@ export default async function HomePage({
                 className="mx-auto mt-4 h-56 w-full object-contain"
               />
               <div className="mt-4 flex items-center justify-between">
-                <p className="font-black text-navy">{money(heroMain.lotPrice, heroMain.currency)}</p>
+                <p className="font-black text-navy">{money(heroMain.lotPrice, heroMain.currency, locale)}</p>
                 <Link
                   href={localePath(locale, `/request?product=${heroMain.slug}`)}
                   className="rounded-full bg-accent px-4 py-2 text-sm font-bold text-cream"
@@ -119,7 +128,7 @@ export default async function HomePage({
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={heroSide.imageUrl} alt="" className="mx-auto my-4 h-36 object-contain" />
               <div>
-                <p className="font-black">{money(heroSide.lotPrice, heroSide.currency)}</p>
+                <p className="font-black">{money(heroSide.lotPrice, heroSide.currency, locale)}</p>
                 <Link
                   href={localePath(locale, `/goods/${heroSide.slug}`)}
                   className="mt-3 inline-flex rounded-full bg-navy px-4 py-2 text-sm font-bold text-cream"
