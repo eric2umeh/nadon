@@ -30,7 +30,7 @@ export default async function MediaPage() {
         {media.map((m) => (
           <figure key={m.id} className="overflow-hidden rounded-3xl bg-navy-2">
             {m.kind === "VIDEO" ? (
-              <video src={m.url} controls className="h-48 w-full object-cover" />
+              <video src={m.url} controls className="h-64 w-full bg-navy object-contain" />
             ) : (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={m.url} alt={m.captionEn} className="h-48 w-full object-cover" />
