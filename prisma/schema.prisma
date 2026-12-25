@@ -23,7 +23,7 @@ model Setting {
   id             String @id @default("main")
   companyName    String @default("Nadon")
   officePhone    String @default("+234 803 727 8040")
-  officeWhatsapp String @default("2348030000000")
+  officeWhatsapp String @default("2348037278040")
   officeEmail    String @default("office@nadonimportation.com")
   alertEmail     String @default("office@nadonimportation.com")
   officeAddress  String @default("Alaba International Market, Lagos, Nigeria")
