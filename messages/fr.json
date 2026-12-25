@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nadon | Marchandises d’occasion du Japon à Lagos",
-    "description": "Vélos, machines à tricoter, machines à coudre, bus Hiace et plus, en gros, du Japon. Marché Alaba, Lagos. Appelez le bureau avant de payer."
+    "description": "Vélos, véhicules, consoles, musique, machines, groupes et plus, en gros, du Japon. Marché Alaba, Lagos. Appelez le bureau avant de payer."
   },
   "brand": "Nadon",
   "nav": {
@@ -30,7 +30,7 @@
   },
   "shop": {
     "welcome": "Bienvenue chez Nadon",
-    "search": "Rechercher vélos, machines, bus...",
+    "search": "Rechercher vélos, jeux, machines, bus...",
     "track": "Suivi",
     "request": "Demande",
     "categories": "Acheter par catégorie",
@@ -50,7 +50,7 @@
     "text": "Nous confirmons vos articles et l’acompte au téléphone. Ne payez pas avant d’avoir parlé au bureau."
   },
   "stats": {
-    "bikes": "Vélos Mama Chari et pliants",
+    "bikes": "Vélos, véhicules et machines",
     "trips": "Un voyage tous les 3–4 mois",
     "boxes": "Environ 10–20 conteneurs",
     "market": "Marché international d’Alaba"
