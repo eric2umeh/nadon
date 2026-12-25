@@ -22,7 +22,7 @@ model User {
 model Setting {
   id             String @id @default("main")
   companyName    String @default("Nadon")
-  officePhone    String @default("+234 803 000 0000")
+  officePhone    String @default("+234 803 727 8040")
   officeWhatsapp String @default("2348030000000")
   officeEmail    String @default("office@nadonimportation.com")
   alertEmail     String @default("office@nadonimportation.com")
