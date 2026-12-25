@@ -41,7 +41,7 @@ async function main() {
     create: {
       id: "main",
       companyName: "Nadon",
-      officePhone: "+234 803 000 0000",
+      officePhone: "+234 803 727 8040",
       officeWhatsapp: "2348030000000",
       officeEmail: "office@nadonimportation.com",
       alertEmail: "office@nadonimportation.com",
