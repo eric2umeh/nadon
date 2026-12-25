@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Logo } from "@/components/Logo";
 import { getSession } from "@/lib/auth";
 import { logoutAction } from "./actions";
 
@@ -36,7 +37,7 @@ function AdminShell({
   return (
     <div className="min-h-screen bg-paper">
       <aside className="fixed inset-y-0 left-0 hidden w-60 overflow-y-auto bg-navy p-5 text-cream md:block">
-        <p className="font-display text-xl text-gold">Nadon</p>
+        <Logo light />
         <p className="mt-1 text-xs text-cream/70">
           {user.name} · {user.role === "ADMIN" ? "Admin" : "Staff"}
         </p>
@@ -64,7 +65,7 @@ function AdminShell({
       </aside>
       <div className="md:pl-60">
         <header className="flex items-center justify-between border-b border-line bg-paper px-4 py-3 md:hidden">
-          <p className="font-display text-ink">Nadon</p>
+          <Logo markClassName="h-8 w-8" />
           <form action={logoutAction}>
             <button className="text-sm">Sign out</button>
           </form>
