@@ -37,12 +37,17 @@ async function main() {
 
   await prisma.setting.upsert({
     where: { id: "main" },
-    update: { aboutEn, aboutFr },
+    update: {
+      aboutEn,
+      aboutFr,
+      officePhone: "+234 803 727 8040",
+      officeWhatsapp: "2348037278040",
+    },
     create: {
       id: "main",
       companyName: "Nadon",
       officePhone: "+234 803 727 8040",
-      officeWhatsapp: "2348030000000",
+      officeWhatsapp: "2348037278040",
       officeEmail: "office@nadonimportation.com",
       alertEmail: "office@nadonimportation.com",
       officeAddress: "Alaba International Market, Lagos, Nigeria",
@@ -74,7 +79,7 @@ async function main() {
       ...copy,
       categoryId: cat[p.category],
       imageUrl: p.imageUrl,
-      gallery: "[]",
+      gallery: JSON.stringify(p.gallery ?? []),
       lotPrice: 0,
       typicalQty: p.typicalQty ?? 1,
       featured: Boolean(p.featured),
