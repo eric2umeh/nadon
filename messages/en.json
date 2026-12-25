@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nadon | Used goods from Japan to Lagos",
-    "description": "Wholesale used bicycles, knitting machines, sewing machines, Hiace buses and more from Japan. Alaba International Market, Lagos. Call the office before you pay."
+    "description": "Wholesale used bicycles, vehicles, game consoles, music gear, machines, generators and more from Japan. Alaba International Market, Lagos. Call the office before you pay."
   },
   "brand": "Nadon",
   "nav": {
@@ -30,7 +30,7 @@
   },
   "shop": {
     "welcome": "Welcome to Nadon",
-    "search": "Search bicycles, machines, buses and more...",
+    "search": "Search bicycles, games, machines, buses and more...",
     "track": "Track",
     "request": "Request",
     "categories": "Shop from top categories",
@@ -50,7 +50,7 @@
     "text": "We confirm your items and the deposit on the phone. Do not pay until you have spoken with the office."
   },
   "stats": {
-    "bikes": "Mama Chari & folding bikes",
+    "bikes": "Bicycles, vehicles and machines",
     "trips": "A trip every 3–4 months",
     "boxes": "About 10–20 containers",
     "market": "Alaba International Market"

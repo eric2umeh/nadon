@@ -11,7 +11,10 @@ const sans = DM_Sans({
 export const metadata: Metadata = {
   title: "Nadon | Used goods from Japan to Lagos",
   description:
-    "Wholesale used bicycles, knitting machines, sewing machines, Hiace buses and more from Japan. Alaba International Market, Lagos.",
+    "Wholesale used bicycles, vehicles, game consoles, machines, generators and more from Japan. Alaba International Market, Lagos.",
+  icons: {
+    icon: "/logo-mark.svg",
+  },
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {

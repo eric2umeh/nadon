@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { Logo } from "@/components/Logo";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -33,7 +34,8 @@ export default function LoginPage() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-navy px-4">
       <form onSubmit={onSubmit} className="w-full max-w-md rounded-3xl border border-line bg-navy-2 p-8">
-        <p className="text-xs uppercase tracking-[0.2em] text-gold">Office</p>
+        <Logo />
+        <p className="mt-4 text-xs uppercase tracking-[0.2em] text-gold">Office</p>
         <h1 className="font-display mt-2 text-3xl text-ink">Sign in</h1>
         <p className="mt-2 text-sm text-muted">Staff and admin only.</p>
         <label className="mt-6 block text-sm">

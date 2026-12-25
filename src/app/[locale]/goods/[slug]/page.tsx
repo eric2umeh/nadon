@@ -79,7 +79,7 @@ export default async function ProductPage({
           <div className="mt-8 grid grid-cols-2 gap-4 rounded-3xl border border-line bg-navy-2 p-5">
             <div>
               <p className="text-xs uppercase tracking-wide text-muted">{t(messages, "featured.lot")}</p>
-              <p className="font-display text-2xl text-ink">{money(product.lotPrice, product.currency)}</p>
+              <p className="font-display text-2xl text-ink">{money(product.lotPrice, product.currency, locale)}</p>
             </div>
             <div>
               <p className="text-xs uppercase tracking-wide text-muted">{t(messages, "featured.qty")}</p>

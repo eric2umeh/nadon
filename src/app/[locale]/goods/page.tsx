@@ -15,7 +15,10 @@ export default async function GoodsPage({
   const { locale } = await params;
   const { q, cat } = await searchParams;
   const messages = getMessages(locale);
-  const categories = await prisma.category.findMany({ orderBy: { sortOrder: "asc" } });
+  const categories = await prisma.category.findMany({
+    where: { products: { some: { active: true } } },
+    orderBy: { sortOrder: "asc" },
+  });
 
   const products = await prisma.product.findMany({
     where: {

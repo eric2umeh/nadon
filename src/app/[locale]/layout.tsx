@@ -34,6 +34,7 @@ export default async function LocaleLayout({
   const messages = getMessages(locale);
   const settings = await getSettings();
   const categories = await prisma.category.findMany({
+    where: { products: { some: { active: true } } },
     orderBy: { sortOrder: "asc" },
     select: { slug: true, nameEn: true, nameFr: true },
   });

@@ -57,7 +57,7 @@ export function ProductCard({
         <p className="mt-1 line-clamp-2 text-xs text-muted">
           {localize(locale, product.summaryEn, product.summaryFr)}
         </p>
-        <p className="mt-3 text-base font-black text-navy">{money(product.lotPrice, product.currency)}</p>
+        <p className="mt-3 text-base font-black text-navy">{money(product.lotPrice, product.currency, locale)}</p>
         <p className="text-xs text-muted">
           {lotLabel} · {qtyLabel} {product.typicalQty}
         </p>

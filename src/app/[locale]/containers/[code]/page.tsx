@@ -84,7 +84,7 @@ export default async function ContainerDetailPage({
                   </Link>
                 </td>
                 <td className="px-4 py-3">{item.quantity}</td>
-                <td className="px-4 py-3">{money(item.lotPrice)}</td>
+                <td className="px-4 py-3">{money(item.lotPrice, "NGN", locale)}</td>
                 <td className="px-4 py-3">
                   {item.quantity
                     ? `${Math.round((item.reservedQty / item.quantity) * 100)}%`

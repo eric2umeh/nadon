@@ -7,6 +7,7 @@ import { useState } from "react";
 import type { Messages } from "@/lib/i18n";
 import { localePath, t } from "@/lib/i18n";
 import { telHref } from "@/lib/format";
+import { Logo } from "@/components/Logo";
 
 type Cat = { slug: string; nameEn: string; nameFr: string };
 
@@ -55,11 +56,8 @@ export function SiteHeader({
 
       <div className="border-b border-line bg-cream">
         <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 md:gap-6 md:px-8">
-          <Link href={localePath(locale, "/")} className="flex shrink-0 items-center gap-2">
-            <span className="grid h-9 w-9 place-items-center rounded-lg bg-navy text-sm font-black text-cream">
-              N
-            </span>
-            <span className="text-xl font-black tracking-tight text-ink">Nadon</span>
+          <Link href={localePath(locale, "/")} className="flex shrink-0 items-center" aria-label="Nadon">
+            <Logo />
           </Link>
 
           <form
@@ -154,10 +152,7 @@ export function SiteFooter({
     <footer className="mt-16 bg-[#111827] text-white">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:grid-cols-4 md:px-8">
         <div>
-          <p className="flex items-center gap-2 text-xl font-black">
-            <span className="grid h-8 w-8 place-items-center rounded-lg bg-navy text-sm">N</span>
-            Nadon
-          </p>
+          <Logo light markClassName="h-8 w-8" />
           <p className="mt-4 max-w-xs text-sm text-white/70">{t(messages, "footer.line")}</p>
         </div>
         <div className="text-sm">

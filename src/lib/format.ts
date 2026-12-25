@@ -1,5 +1,5 @@
-export function money(amount: number, currency = "NGN") {
-  if (!amount) return "Call for price";
+export function money(amount: number, currency = "NGN", locale = "en") {
+  if (!amount) return locale === "fr" ? "Prix sur demande" : "Call for price";
   try {
     return new Intl.NumberFormat("en-NG", {
       style: "currency",

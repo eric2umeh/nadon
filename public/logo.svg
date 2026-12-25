@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" fill="none" role="img" aria-label="Nadon">
+  <rect width="64" height="64" rx="16" fill="#2B6CFF"/>
+  <path fill="#FFFFFF" d="M16 47V17h9.2L37.4 35.6V17H48v30h-9.2L26.6 28.4V47H16z"/>
+  <rect x="16" y="50.5" width="32" height="3.5" rx="1.75" fill="#FFC43D"/>
+  <text x="78" y="42" fill="#111827" font-family="DM Sans, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1.2">Nadon</text>
+</svg>
