@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   title: "Nadon | Used goods from Japan to Lagos",
   description:
     "Wholesale used bicycles, vehicles, game consoles, machines, generators and more from Japan. Alaba International Market, Lagos.",
+  icons: {
+    icon: "/logo-mark.svg",
+  },
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
