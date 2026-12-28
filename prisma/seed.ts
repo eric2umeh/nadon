@@ -177,17 +177,17 @@ async function main() {
   const media = [
     {
       kind: "VIDEO",
-      url: "https://videos.pexels.com/video-files/6169058/6169058-sd_640_360_25fps.mp4",
-      captionEn: "Container being loaded at the port",
-      captionFr: "Chargement du conteneur au port",
+      url: "/media/videos/offload-bikes.mp4",
+      captionEn: "Bicycles being offloaded and lined up in the yard",
+      captionFr: "Vélos déchargés et alignés dans la cour",
       page: "HOME",
       sortOrder: 1,
     },
     {
       kind: "VIDEO",
-      url: "https://videos.pexels.com/video-files/7578552/7578552-sd_640_360_30fps.mp4",
-      captionEn: "Goods arriving and offloaded from the container",
-      captionFr: "Marchandises qui arrivent et sont déchargées du conteneur",
+      url: "/media/videos/yard-goods.mp4",
+      captionEn: "Goods in the yard after they arrive",
+      captionFr: "Marchandises dans la cour après leur arrivée",
       page: "HOME",
       sortOrder: 2,
     },
@@ -228,6 +228,17 @@ async function main() {
   const existingMedia = await prisma.media.count();
   if (existingMedia === 0) {
     await prisma.media.createMany({ data: media });
+  } else {
+    for (const item of media.filter((row) => row.kind === "VIDEO")) {
+      await prisma.media.updateMany({
+        where: { page: "HOME", kind: "VIDEO", sortOrder: item.sortOrder },
+        data: {
+          url: item.url,
+          captionEn: item.captionEn,
+          captionFr: item.captionFr,
+        },
+      });
+    }
   }
 
   console.log(`Seed done. ${catalogProducts.length} products.`);

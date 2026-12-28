@@ -2,6 +2,7 @@
 
 import { MessageCircle, Send, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import type { Messages } from "@/lib/i18n";
 import { t } from "@/lib/i18n";
 
@@ -13,7 +14,11 @@ type ChatMsg = {
   createdAt: string;
 };
 
+export const OPEN_CHAT_EVENT = "nadon:open-chat";
+
 export function ChatWidget({ locale, messages }: { locale: string; messages: Messages }) {
+  const pathname = usePathname();
+  const isHome = pathname === `/${locale}` || pathname === `/${locale}/`;
   const [open, setOpen] = useState(false);
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -24,8 +29,16 @@ export function ChatWidget({ locale, messages }: { locale: string; messages: Mes
   const bottom = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const saved = localStorage.getItem("nadon_chat_id");
-    if (saved) setConversationId(saved);
+    const restore = window.setTimeout(() => {
+      const saved = localStorage.getItem("nadon_chat_id");
+      if (saved) setConversationId(saved);
+    }, 0);
+    const openChat = () => setOpen(true);
+    window.addEventListener(OPEN_CHAT_EVENT, openChat);
+    return () => {
+      window.clearTimeout(restore);
+      window.removeEventListener(OPEN_CHAT_EVENT, openChat);
+    };
   }, []);
 
   useEffect(() => {
@@ -100,7 +113,11 @@ export function ChatWidget({ locale, messages }: { locale: string; messages: Mes
     <>
       <button
         onClick={() => setOpen(true)}
-        className="fixed bottom-5 right-5 z-50 grid h-14 w-14 place-items-center rounded-full bg-navy text-cream shadow-xl"
+        className={
+          isHome
+            ? "fixed bottom-3 right-3 z-50 grid h-11 w-11 place-items-center rounded-full bg-navy text-cream shadow-xl ring-1 ring-white/20 md:bottom-5 md:right-5 md:h-12 md:w-12"
+            : "fixed bottom-5 right-5 z-50 grid h-14 w-14 place-items-center rounded-full bg-navy text-cream shadow-xl"
+        }
         aria-label={t(messages, "chat.open")}
       >
         <MessageCircle />
