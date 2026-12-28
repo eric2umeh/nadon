@@ -8,6 +8,13 @@ import type { Messages } from "@/lib/i18n";
 import { localePath, t } from "@/lib/i18n";
 import { telHref } from "@/lib/format";
 import { Logo } from "@/components/Logo";
+import { HomeHeader } from "@/components/home/HomeHeader";
+import homeStyles from "@/components/home/chrome.module.css";
+
+function useIsHome(locale: string) {
+  const pathname = usePathname();
+  return pathname === `/${locale}` || pathname === `/${locale}/`;
+}
 
 type Cat = { slug: string; nameEn: string; nameFr: string };
 
@@ -24,6 +31,10 @@ export function SiteHeader({
 }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const isHome = useIsHome(locale);
+  if (isHome) {
+    return <HomeHeader locale={locale} messages={messages} phone={phone} categories={categories} />;
+  }
   const rest = pathname.replace(/^\/(en|fr)/, "") || "/";
   const other = locale === "en" ? "fr" : "en";
 
@@ -148,8 +159,9 @@ export function SiteFooter({
   phone: string;
   address: string;
 }) {
+  const isHome = useIsHome(locale);
   return (
-    <footer className="mt-16 bg-[#111827] text-white">
+    <footer className={isHome ? `${homeStyles.footer} text-white` : "mt-16 bg-[#111827] text-white"}>
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:grid-cols-4 md:px-8">
         <div>
           <Logo light markClassName="h-8 w-8" />
@@ -172,7 +184,7 @@ export function SiteFooter({
           </div>
         </div>
         <div className="text-sm">
-          <p className="font-semibold">Office</p>
+          <p className="font-semibold">{isHome ? messages.home.footerOffice : "Office"}</p>
           <p className="mt-3 text-white/70">{phone}</p>
           <p className="mt-1 text-white/70">{address}</p>
         </div>

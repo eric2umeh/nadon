@@ -206,5 +206,248 @@
   "footer": {
     "line": "Marchandises d’occasion du Japon. Lots de gros depuis Alaba, Lagos.",
     "rights": "Nadon"
+  },
+  "home": {
+    "header": {
+      "menu": "Menu",
+      "close": "Fermer le menu",
+      "search": "Rechercher des marchandises",
+      "switchTo": "English"
+    },
+    "footerOffice": "Bureau",
+    "whatsappMessage": "Bonjour, je souhaite des informations sur les marchandises de Nadon.",
+    "watch": "Voir comment ça marche",
+    "callOffice": "Appeler le bureau",
+    "illustration": "Illustration avec des données d’exemple",
+    "demoTag": "Exemple",
+    "background": [
+      "Japon → Lagos",
+      "Conteneur ND-JP-2026-03",
+      "Demande ND-8F3K2A",
+      "Vélos × 40",
+      "Acompte convenu",
+      "Marché d’Alaba",
+      "Cotonou",
+      "Groupes × 12",
+      "Sur le navire",
+      "Déchargement",
+      "Machines à coudre × 55",
+      "Prêt à récupérer"
+    ],
+    "catalog": {
+      "eyebrow": "Vente en gros Japon → Lagos",
+      "line1": "Le meilleur de l’occasion japonaise.",
+      "line2": "Livré jusqu’à votre marché.",
+      "text": "Nadon achemine des conteneurs entiers de marchandises d’occasion du Japon à Alaba, Lagos. Choisissez vos lots, envoyez une demande, puis appelez le bureau.",
+      "seeGoods": "Voir les marchandises",
+      "stats": {
+        "goods": "types de marchandises",
+        "boxes": "conteneurs",
+        "months": "mois par voyage",
+        "countries": "pays acheteurs"
+      },
+      "block": "Conteneur Nadon",
+      "blockDetail": "Lots en gros venus du Japon",
+      "pickerTitle": "Ouvrez une catégorie",
+      "pickerText": "Chaque conteneur est trié en lots pour la vente en gros.",
+      "count": "{n} lots",
+      "browse": "Parcourir les marchandises",
+      "all": "Tout",
+      "lotPrice": "Prix du lot",
+      "qty": "Quantité habituelle",
+      "request": "Demander ce lot",
+      "requested": "Ajouté à votre demande",
+      "note": "Vendu en lot de gros. Aucun paiement en ligne.",
+      "captions": [
+        [
+          "Choisissez une catégorie",
+          "Commencez par ce que vos clients recherchent."
+        ],
+        [
+          "Ouvrez un lot",
+          "Consultez la photo, la quantité et le prix du lot."
+        ],
+        [
+          "Demandez ce lot",
+          "Un clic suffit pour lancer votre demande."
+        ]
+      ]
+    },
+    "journey": {
+      "eyebrow": "Le trajet du conteneur",
+      "line1": "Du Japon à Lagos.",
+      "line2": "Suivez chaque conteneur.",
+      "text": "Suivez chaque conteneur depuis son chargement au Japon jusqu’à l’entrepôt d’Alaba, et découvrez son contenu avant l’arrivée.",
+      "cta": "Voir les conteneurs",
+      "block": "Route maritime",
+      "blockDetail": "Du Japon à Lagos par bateau",
+      "mapTitle": "Cap sur Lagos",
+      "japan": "Japon",
+      "lagos": "Lagos",
+      "inside": "Marchandises à bord",
+      "qty": "Qté",
+      "eta": "Arrivée prévue",
+      "sampleTitle": "Exemple de conteneur du Japon",
+      "sampleEta": "Dans environ 5 semaines",
+      "captions": [
+        [
+          "Chargé au Japon",
+          "Chaque conteneur est préparé et rempli au Japon."
+        ],
+        [
+          "En pleine mer",
+          "Suivez le navire jusqu’au Nigeria."
+        ],
+        [
+          "À l’entrepôt",
+          "Les marchandises sont déchargées et stockées à Alaba."
+        ]
+      ]
+    },
+    "request": {
+      "eyebrow": "Demander des marchandises",
+      "line1": "Choisissez vos lots.",
+      "line2": "Envoyez une seule demande.",
+      "text": "Regroupez tout ce dont vous avez besoin dans une seule demande. Sans compte ni paiement. Vous recevez aussitôt un code de suivi.",
+      "cta": "Faire une demande",
+      "block": "Demande de marchandises",
+      "blockDetail": "Plusieurs lots, un seul code",
+      "panelTitle": "Nouvelle demande",
+      "items": "Lots souhaités",
+      "buyer": "Vos coordonnées",
+      "name": "Nom",
+      "phone": "Téléphone",
+      "city": "Ville",
+      "pickup": "Retrait",
+      "pickupValue": "Je viens de Cotonou",
+      "sampleName": "Koffi Adjovi",
+      "samplePhone": "+229 01 00 00 00",
+      "sampleCity": "Cotonou, Bénin",
+      "submit": "Envoyer la demande",
+      "done": "Demande reçue",
+      "code": "Votre code de suivi",
+      "callNow": "Appelez maintenant le bureau avec ce code. N’envoyez pas encore d’argent.",
+      "captions": [
+        [
+          "Ajoutez vos lots",
+          "Choisissez les marchandises dans la liste."
+        ],
+        [
+          "Ajustez les quantités",
+          "Modifiez chaque lot et indiquez vos coordonnées."
+        ],
+        [
+          "Recevez votre code",
+          "Gardez ce code et appelez le bureau."
+        ]
+      ]
+    },
+    "track": {
+      "eyebrow": "Appel et suivi",
+      "line1": "Un appel au bureau.",
+      "line2": "Puis suivez vos marchandises.",
+      "text": "Le bureau confirme vos articles et fixe avec vous l’acompte correspondant par téléphone. Ensuite, suivez chaque étape grâce à votre code.",
+      "cta": "Suivre une commande",
+      "block": "Ligne du bureau",
+      "blockDetail": "Appelez avant tout paiement",
+      "calling": "Appel au bureau Nadon",
+      "connected": "En ligne",
+      "agreed": "Acompte convenu pour ces articles",
+      "code": "Code de suivi",
+      "total": "Total convenu",
+      "deposit": "Acompte",
+      "paid": "Montant payé",
+      "balance": "Reste à payer",
+      "sample": "Montants fictifs à titre d’exemple",
+      "captions": [
+        [
+          "Appelez le bureau",
+          "Confirmez vos lots et convenez de l’acompte."
+        ],
+        [
+          "Payez comme convenu",
+          "Le bureau enregistre vos paiements."
+        ],
+        [
+          "Récupérez vos marchandises",
+          "Suivez la commande jusqu’à ce qu’elle soit prête."
+        ]
+      ]
+    },
+    "landscape": {
+      "eyebrow": "Catégories",
+      "line1": "Tout le contenu du conteneur.",
+      "line2": "Classé pour votre commerce.",
+      "text": "Des vélos aux groupes électrogènes, chaque catégorie réunit les lots que Nadon rapporte du Japon.",
+      "center": "Nadon",
+      "centerDetail": "Alaba, Lagos",
+      "count": "{n} articles",
+      "cta": "Voir les lots"
+    },
+    "featured": {
+      "eyebrow": "Lots à la une",
+      "line1": "Des lots à découvrir.",
+      "line2": "Tout droit venus du Japon.",
+      "all": "Voir toutes les marchandises"
+    },
+    "regular": {
+      "eyebrow": "Acheteurs réguliers",
+      "line1": "Ce que les commerçants",
+      "line2": "reviennent chercher.",
+      "badge": "Choix des habitués"
+    },
+    "card": {
+      "lot": "Prix du lot",
+      "qty": "Quantité habituelle",
+      "view": "Voir le lot"
+    },
+    "containers": {
+      "eyebrow": "Prochains conteneurs",
+      "line1": "En route",
+      "line2": "vers Lagos.",
+      "eta": "Arrivée prévue",
+      "view": "Voir ce conteneur",
+      "all": "Tous les conteneurs",
+      "items": "{n} lots à bord",
+      "progress": "Étape {n} sur {total}",
+      "empty": "Aucun conteneur n’est publié pour le moment. Envoyez une demande et le bureau vous dira ce qui arrive."
+    },
+    "chat": {
+      "eyebrow": "Discuter avec le bureau",
+      "line1": "Écrivez en français.",
+      "line2": "Nous vous lisons en anglais.",
+      "text": "Utilisez le chat pour vous renseigner sur les marchandises. Chaque message peut être traduit entre le français et l’anglais. Pour réserver ou payer, appelez le bureau.",
+      "open": "Ouvrir le chat",
+      "title": "Chat du bureau",
+      "buyer": "Acheteur · Cotonou",
+      "office": "Bureau Nadon · Lagos",
+      "original": "Bonjour, avez-vous des vélos dans le prochain conteneur ?",
+      "translated": "Hello, do you have bicycles in the next container?",
+      "translatedLabel": "Traduit en anglais",
+      "reply": "Yes. Send a request and call us to confirm.",
+      "replyTranslated": "Oui. Envoyez une demande et appelez-nous pour confirmer.",
+      "replyLabel": "Traduit en français"
+    },
+    "gallery": {
+      "eyebrow": "Sur le terrain",
+      "line1": "Chargement et déchargement.",
+      "line2": "Voyez comment tout circule.",
+      "text": "Des images réelles prises sur place pendant le chargement et le déchargement des conteneurs."
+    },
+    "wish": {
+      "eyebrow": "Vous ne trouvez pas ?",
+      "line1": "Vous cherchez autre chose ?",
+      "line2": "Dites-nous quoi rapporter.",
+      "text": "Si un produit ne figure pas dans la liste, demandez-le. Le bureau s’appuie sur ces demandes pour remplir les prochains conteneurs.",
+      "cta": "Demander un produit"
+    },
+    "final": {
+      "eyebrow": "Le bureau d’abord",
+      "line1": "Prêt à réserver vos lots ?",
+      "line2": "Commencez par une demande.",
+      "text": "Veuillez appeler le bureau avant d’envoyer de l’argent. Nous confirmons vos articles et l’acompte par téléphone.",
+      "request": "Faire une demande",
+      "whatsapp": "WhatsApp"
+    }
   }
 }

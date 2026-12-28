@@ -206,5 +206,248 @@
   "footer": {
     "line": "Used goods from Japan. Wholesale lots from Alaba, Lagos.",
     "rights": "Nadon"
+  },
+  "home": {
+    "header": {
+      "menu": "Menu",
+      "close": "Close menu",
+      "search": "Search goods",
+      "switchTo": "Français"
+    },
+    "footerOffice": "Office",
+    "whatsappMessage": "Hello, I want to ask about goods from Nadon.",
+    "watch": "Watch how it works",
+    "callOffice": "Call the office",
+    "illustration": "Illustration with sample data",
+    "demoTag": "Sample view",
+    "background": [
+      "Japan → Lagos",
+      "Container ND-JP-2026-03",
+      "Request ND-8F3K2A",
+      "Bicycles × 40",
+      "Deposit agreed",
+      "Alaba Market",
+      "Cotonou",
+      "Generators × 12",
+      "On the ship",
+      "Offloading",
+      "Sewing machines × 55",
+      "Ready to collect"
+    ],
+    "catalog": {
+      "eyebrow": "Japan → Lagos wholesale",
+      "line1": "Japan's best used goods.",
+      "line2": "Delivered to your market.",
+      "text": "Nadon brings full containers of used goods from Japan to Alaba, Lagos. Choose your lots, send a request, then call the office.",
+      "seeGoods": "See goods",
+      "stats": {
+        "goods": "goods types",
+        "boxes": "containers",
+        "months": "months per trip",
+        "countries": "countries buying"
+      },
+      "block": "Nadon container",
+      "blockDetail": "Wholesale lots from Japan",
+      "pickerTitle": "Open a category",
+      "pickerText": "Every container is sorted into wholesale lots.",
+      "count": "{n} lots",
+      "browse": "Browse goods",
+      "all": "All",
+      "lotPrice": "Price for the lot",
+      "qty": "Usual quantity",
+      "request": "Request this lot",
+      "requested": "Added to your request",
+      "note": "Sold as a wholesale lot. No payment online.",
+      "captions": [
+        [
+          "Pick a category",
+          "Start with the goods your customers want."
+        ],
+        [
+          "Open a lot",
+          "See the photo, the usual quantity and the lot price."
+        ],
+        [
+          "Request this lot",
+          "One click starts your request."
+        ]
+      ]
+    },
+    "journey": {
+      "eyebrow": "Container journey",
+      "line1": "From Japan to Lagos.",
+      "line2": "Watch every container arrive.",
+      "text": "Follow each container from loading in Japan to the warehouse in Alaba, and see what is inside before it lands.",
+      "cta": "View containers",
+      "block": "Sea route",
+      "blockDetail": "Japan to Lagos by ship",
+      "mapTitle": "Route to Lagos",
+      "japan": "Japan",
+      "lagos": "Lagos",
+      "inside": "Goods inside",
+      "qty": "Qty",
+      "eta": "Expected arrival",
+      "sampleTitle": "Sample Japan container",
+      "sampleEta": "In about 5 weeks",
+      "captions": [
+        [
+          "Loaded in Japan",
+          "Each container is planned and packed in Japan."
+        ],
+        [
+          "Across the sea",
+          "Follow the ship until it reaches Nigeria."
+        ],
+        [
+          "Into the warehouse",
+          "Goods are offloaded and stored in Alaba."
+        ]
+      ]
+    },
+    "request": {
+      "eyebrow": "Request goods",
+      "line1": "Choose your lots.",
+      "line2": "Send one request.",
+      "text": "Put everything you need in a single request. No account and no payment. You get a tracking code straight away.",
+      "cta": "Request goods",
+      "block": "Goods request",
+      "blockDetail": "Several lots, one code",
+      "panelTitle": "New goods request",
+      "items": "Lots you want",
+      "buyer": "Your details",
+      "name": "Name",
+      "phone": "Phone",
+      "city": "City",
+      "pickup": "Pickup",
+      "pickupValue": "Coming from Cotonou",
+      "sampleName": "Koffi Adjovi",
+      "samplePhone": "+229 01 00 00 00",
+      "sampleCity": "Cotonou, Benin",
+      "submit": "Send request",
+      "done": "Request received",
+      "code": "Your tracking code",
+      "callNow": "Now call the office with this code. Do not send money yet.",
+      "captions": [
+        [
+          "Add your lots",
+          "Pick the goods you want from the list."
+        ],
+        [
+          "Set quantities",
+          "Adjust each lot and tell us who you are."
+        ],
+        [
+          "Get your code",
+          "Keep this code and call the office."
+        ]
+      ]
+    },
+    "track": {
+      "eyebrow": "Call and track",
+      "line1": "One call to the office.",
+      "line2": "Then track your goods.",
+      "text": "The office confirms your items and agrees a deposit for them on the phone. After that, follow every step with your code.",
+      "cta": "Track an order",
+      "block": "Office line",
+      "blockDetail": "Call before any payment",
+      "calling": "Calling the Nadon office",
+      "connected": "Connected",
+      "agreed": "Deposit agreed for these items",
+      "code": "Tracking code",
+      "total": "Agreed total",
+      "deposit": "Deposit",
+      "paid": "Amount paid",
+      "balance": "Balance left",
+      "sample": "Fictional sample amounts",
+      "captions": [
+        [
+          "Call the office",
+          "Confirm your lots and agree the deposit."
+        ],
+        [
+          "Pay as agreed",
+          "Payments are recorded by the office."
+        ],
+        [
+          "Collect your goods",
+          "Follow the order until it is ready."
+        ]
+      ]
+    },
+    "landscape": {
+      "eyebrow": "Categories",
+      "line1": "Everything in the container.",
+      "line2": "Sorted for your trade.",
+      "text": "From bicycles to generators, each category gathers the lots Nadon brings from Japan.",
+      "center": "Nadon",
+      "centerDetail": "Alaba, Lagos",
+      "count": "{n} goods",
+      "cta": "Browse lots"
+    },
+    "featured": {
+      "eyebrow": "Featured lots",
+      "line1": "Lots worth a look.",
+      "line2": "Straight from Japan.",
+      "all": "View all goods"
+    },
+    "regular": {
+      "eyebrow": "Regular buyers",
+      "line1": "What traders",
+      "line2": "come back for.",
+      "badge": "Regular pick"
+    },
+    "card": {
+      "lot": "Price for the lot",
+      "qty": "Usual quantity",
+      "view": "View lot"
+    },
+    "containers": {
+      "eyebrow": "Upcoming containers",
+      "line1": "On the way",
+      "line2": "to Lagos.",
+      "eta": "Expected arrival",
+      "view": "See this container",
+      "all": "All containers",
+      "items": "{n} lots inside",
+      "progress": "Stage {n} of {total}",
+      "empty": "No container is published right now. Send a request and the office will tell you what is coming."
+    },
+    "chat": {
+      "eyebrow": "Chat with the office",
+      "line1": "Ask in French.",
+      "line2": "We read it in English.",
+      "text": "Use the chat to ask about goods. Each message can be translated between French and English. For booking and payment, call the office.",
+      "open": "Open chat",
+      "title": "Office chat",
+      "buyer": "Buyer · Cotonou",
+      "office": "Nadon office · Lagos",
+      "original": "Bonjour, avez-vous des vélos dans le prochain conteneur ?",
+      "translated": "Hello, do you have bicycles in the next container?",
+      "translatedLabel": "Translated into English",
+      "reply": "Yes. Send a request and call us to confirm.",
+      "replyTranslated": "Oui. Envoyez une demande et appelez-nous pour confirmer.",
+      "replyLabel": "Translated into French"
+    },
+    "gallery": {
+      "eyebrow": "On the ground",
+      "line1": "Loading and offloading.",
+      "line2": "See how the goods move.",
+      "text": "Real footage from the yard as containers are packed and emptied."
+    },
+    "wish": {
+      "eyebrow": "Can't find it?",
+      "line1": "Looking for something else?",
+      "line2": "Tell us what to bring.",
+      "text": "If a product is not on the list, ask for it. The office uses these requests when filling the next containers.",
+      "cta": "Ask for a product"
+    },
+    "final": {
+      "eyebrow": "Office first",
+      "line1": "Ready to book your lots?",
+      "line2": "Start with a request.",
+      "text": "Please call the office before you send any money. We confirm your items and the deposit on the phone.",
+      "request": "Request goods",
+      "whatsapp": "WhatsApp"
+    }
   }
 }
