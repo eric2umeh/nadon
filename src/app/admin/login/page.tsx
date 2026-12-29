@@ -44,7 +44,7 @@ export default function LoginPage() {
             name="email"
             type="email"
             required
-            defaultValue="dike@nadonimportation.com"
+            defaultValue="nadoninvestltd@hotmail.com"
             className="mt-1 w-full rounded-xl border border-line px-3 py-3"
           />
         </label>
@@ -65,7 +65,7 @@ export default function LoginPage() {
           {loading ? "Signing in…" : "Sign in"}
         </button>
         <p className="mt-6 text-xs text-muted">
-          First login: dike@nadonimportation.com / NadonAdmin2026
+          First login: nadoninvestltd@hotmail.com / NadonAdmin2026
           <br />
           Staff: office@nadonimportation.com / NadonStaff2026
         </p>

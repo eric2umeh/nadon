@@ -16,11 +16,11 @@ async function main() {
   const staffHash = await bcrypt.hash(staffPassword, 10);
   
   await prisma.user.upsert({
-    where: { email: "dike@nadonimportation.com" },
+    where: { email: "nadoninvestltd@hotmail.com" },
     update: {},
     create: {
       name: "Dike",
-      email: "dike@nadonimportation.com",
+      email: "nadoninvestltd@hotmail.com",
       passwordHash: adminHash,
       role: "ADMIN",
     },
@@ -55,8 +55,8 @@ async function main() {
       companyName: "Nadon",
       officePhone: "+234 803 727 8040",
       officeWhatsapp: "2348037278040",
-      officeEmail: "office@nadonimportation.com",
-      alertEmail: "office@nadonimportation.com",
+      officeEmail: "nadoninvestltd@hotmail.com",
+      alertEmail: "nadoninvestltd@hotmail.com",
       officeAddress: "Alaba International Market, Lagos, Nigeria",
       hours: "Monday – Saturday, 9:00am – 6:00pm",
       aboutEn,
