@@ -19,7 +19,7 @@ async function sendMail(to: string, subject: string, text: string) {
   });
 
   await transporter.sendMail({
-    from: process.env.SMTP_FROM || "Nadon <office@nadonimportation.com>",
+    from: process.env.SMTP_FROM || "Nadon <nadoninvestltd@hotmail.com>",
     to,
     subject,
     text,
