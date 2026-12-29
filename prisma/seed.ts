@@ -5,9 +5,16 @@ import { catalogCategories, catalogCopy, catalogProducts } from "./catalog";
 const prisma = new PrismaClient();
 
 async function main() {
-  const adminHash = await bcrypt.hash("NadonAdmin2026", 10);
-  const staffHash = await bcrypt.hash("NadonStaff2026", 10);
-
+  const adminPassword = process.env.SEED_ADMIN_PASSWORD;
+  const staffPassword = process.env.SEED_STAFF_PASSWORD;
+  if (!adminPassword || !staffPassword) {
+    throw new Error(
+      "Set SEED_ADMIN_PASSWORD and SEED_STAFF_PASSWORD before seeding.",
+    );
+  }
+  const adminHash = await bcrypt.hash(adminPassword, 10);
+  const staffHash = await bcrypt.hash(staffPassword, 10);
+  
   await prisma.user.upsert({
     where: { email: "dike@nadonimportation.com" },
     update: {},
@@ -96,7 +103,11 @@ async function main() {
     await prisma.stockItem.upsert({
       where: { productId: row.id },
       update: {},
-      create: { productId: row.id, quantity: p.typicalQty ?? 0, location: "Warehouse, Alaba" },
+      create: {
+        productId: row.id,
+        quantity: p.typicalQty ?? 0,
+        location: "Warehouse, Alaba",
+      },
     });
   }
 
@@ -148,7 +159,9 @@ async function main() {
     },
   });
 
-  await prisma.containerItem.deleteMany({ where: { containerId: container.id } });
+  await prisma.containerItem.deleteMany({
+    where: { containerId: container.id },
+  });
   const containerSlugs = [
     "mamacharlie",
     "folding-bicycle",
