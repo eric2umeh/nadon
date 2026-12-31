@@ -69,3 +69,11 @@ export async function login(email: string, password: string) {
 export function isAdmin(user: SessionUser | null) {
   return user?.role === "ADMIN";
 }
+
+/** Only allow internal paths after login, so a link cannot send someone off-site. */
+export function safeNextPath(value: string | null | undefined, fallback = "/admin") {
+  if (!value || !value.startsWith("/") || value.startsWith("//") || value.includes("\\")) {
+    return fallback;
+  }
+  return value;
+}
