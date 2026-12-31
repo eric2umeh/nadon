@@ -1,4 +1,8 @@
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
+import { getSession, isAdmin } from "@/lib/auth";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Photo approval — Nadon",
@@ -119,7 +123,11 @@ function Grid({ items }: { items: Shot[] }) {
   );
 }
 
-export default function PreviewPage() {
+export default async function PreviewPage() {
+  const user = await getSession();
+  if (!user) redirect("/admin/login?next=/preview");
+  if (!isAdmin(user)) redirect("/admin");
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
       <p className="text-xs font-bold uppercase tracking-widest text-navy">Staff only</p>
